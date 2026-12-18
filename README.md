@@ -1,16 +1,18 @@
 # José Ribamar (`sena-mp4`)
 
-I like coding and I build things. This profile is where I post side projects, experiments, and whatever else I feel like shipping.
+I like coding and I'm learning programming by building things. This is where I post experiments and whatever else I feel like putting out.
 
-I code as a side project and side hustle, using AI-assisted workflows to move fast while steadily expanding my engineering skills. Most of what lands here starts from curiosity or a practical problem worth solving.
+Right now, coding is a side project and a side hustle for me. I use AI tools to move faster, and I treat each project as a way to actually learn the fundamentals. Most repos here start from curiosity or a practical problem I ran into.
 
 ## Stack and tools
 
-- Languages: Python, TypeScript, JavaScript, HTML, CSS, Bash, PowerShell
-- Web and frontend: Node.js, Vite, Three.js, WebGL, Progressive Web Apps (PWA), REST APIs
-- Automation and data: Apify, n8n, async Python (`asyncio`, `curl_cffi`), web scraping, data enrichment, JSON/CSV pipelines
-- Testing, CI, and workflows: Vitest, pytest, Git, GitHub Actions, GitHub Pages, Docker, AI-assisted coding
+What I've been using and learning across my projects:
+
+- Languages: Python, TypeScript, JavaScript, HTML, CSS.
+- Web: Node.js, Vite, Three.js, WebGL, PWAs, REST APIs
+- Automation and data: Apify, n8n, async Python (`asyncio`, `curl_cffi`, `httpx`), web scraping, data enrichment, JSON/CSV
+- Testing and workflows: Vitest, pytest, Git, GitHub Actions, GitHub Pages, Docker
 
 ## Say hi
 
-Always open to conversations, feedback, collaborations, or interesting project ideas. Feel free to open an issue on any repo or reach out.
+Open to feedback or collaborating on an idea. Feel free to open an issue on any repo or reach out.
