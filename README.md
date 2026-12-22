@@ -8,10 +8,11 @@ Right now, coding is a side project and a side hustle for me. I use AI tools to 
 
 What I've been using and learning across my projects:
 
-- Languages: Python, TypeScript, JavaScript, HTML, CSS.
-- Web: Node.js, Vite, Three.js, WebGL, PWAs, REST APIs
-- Automation and data: Apify, n8n, async Python (`asyncio`, `curl_cffi`, `httpx`), web scraping, data enrichment, JSON/CSV
-- Testing and workflows: Vitest, pytest, Git, GitHub Actions, GitHub Pages, Docker
+- **Languages:** Python, TypeScript, JavaScript, HTML, CSS.
+- **Web and mobile:** React Native, Expo, React, Vite, Three.js, WebGL, PWAs, REST APIs.
+- **Backend and data:** Supabase, Drizzle ORM, SQLite, Zod, Node.js.
+- **Automation and scraping:** Apify Actors, n8n, async Python (`asyncio`, `httpx`, `curl_cffi`), web scraping, data enrichment, JSON/CSV.
+- **Testing and tooling:** Vitest, Jest, pytest, Playwright, Git, GitHub Actions, GitHub Pages, Docker.
 
 ## Say hi
 
