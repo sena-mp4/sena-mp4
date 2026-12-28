@@ -1,19 +1,23 @@
 # José Ribamar (`sena-mp4`)
 
-I like coding and I'm learning programming by building things. This is where I post experiments and whatever else I feel like putting out.
+I build web apps, data tools, and practical side projects while learning engineering fundamentals by shipping real software.
 
-Right now, coding is a side project and a side hustle for me. I use AI tools to move faster, and I treat each project as a way to actually learn the fundamentals. Most repos here start from curiosity or a practical problem I ran into.
+## Projects
+
+- **[`estudo-sistema` (stude.now)](https://github.com/sena-mp4/estudo-sistema)** ([live app](https://estudo-sistema.estudo-sistema.workers.dev)) — Local-first active recall study app running on Cloudflare Workers (`vinext` + Next.js). Turns notes, PDFs, notebook photos, and short audio clips into spaced-repetition quizzes (`ts-fsrs`), with 10-language i18n, LGPD privacy controls (`/privacidade`, `/termos`), and Pix/Global checkouts. *(This is the live Cloudflare Workers web app, distinct from the older private `stude-now` Expo/React Native prototype.)*
+- **[`sky-radar`](https://github.com/sena-mp4/sky-radar)** — Lightweight 3D browser planetarium and space explorer built with Three.js, TypeScript, and `astronomy-engine`.
+- **[`ia-hybrid-scraper-examples`](https://github.com/sena-mp4/ia-hybrid-scraper-examples)** — Input presets, async Python/Bash/n8n examples, and sample outputs for the Internet Archive Hybrid Scraper Apify Actor.
+- **[`b2b-domain-enricher-examples`](https://github.com/sena-mp4/b2b-domain-enricher-examples)** — API examples, sample output, and an n8n lead-qualification template for the B2B Domain Enricher Apify Actor.
 
 ## Stack and tools
 
-What I've been using and learning across my projects:
+- **Languages:** TypeScript, Python, JavaScript, SQL, HTML, CSS.
+- **Web and edge:** Next.js, `vinext`, React, Cloudflare Workers, Vite, Tailwind CSS, Three.js, PWAs.
+- **Data and auth:** Supabase (PostgreSQL, Row Level Security, Auth), PGlite, Zod, Drizzle ORM, SQLite.
+- **Automation and scraping:** Apify Actors, n8n, async Python (`asyncio`, `httpx`, `curl_cffi`), JSON/CSV pipelines.
+- **Testing and tooling:** Vitest, Playwright, pytest, Git, GitHub Actions, Docker.
 
-- **Languages:** Python, TypeScript, JavaScript, HTML, CSS.
-- **Web and mobile:** React Native, Expo, React, Vite, Three.js, WebGL, PWAs, REST APIs.
-- **Backend and data:** Supabase, Drizzle ORM, SQLite, Zod, Node.js.
-- **Automation and scraping:** Apify Actors, n8n, async Python (`asyncio`, `httpx`, `curl_cffi`), web scraping, data enrichment, JSON/CSV.
-- **Testing and tooling:** Vitest, Jest, pytest, Playwright, Git, GitHub Actions, GitHub Pages, Docker.
+## Contact
 
-## Say hi
-
-Open to feedback or collaborating on an idea. Feel free to open an issue on any repo or reach out.
+- Email: [oi@stude.now](mailto:oi@stude.now)
+- Or open an issue on any public repository.
