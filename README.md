@@ -1,23 +1,19 @@
 # José Ribamar (`sena-mp4`)
 
-I build web apps, data tools, and practical side projects while learning engineering fundamentals by shipping real software.
+I build web apps and study tools. Right now I am focused on [stude.now](https://stude-now.estudo-sistema.workers.dev).
 
-## Projects
+## stude.now
 
-- **[stude.now](https://github.com/sena-mp4/stude-now)** ([live app](https://stude-now.estudo-sistema.workers.dev)) — Local-first active recall study app running on Cloudflare Workers (`vinext` + Next.js). Turns notes, PDFs, notebook photos, and short audio clips into spaced-repetition quizzes (`ts-fsrs`), with 10-language i18n, LGPD privacy controls (`/privacidade`, `/termos`), and Pix/Global checkouts. *(This is the live Cloudflare Workers web app, distinct from the older private `stude-now` Expo/React Native prototype.)*
-- **[`sky-radar`](https://github.com/sena-mp4/sky-radar)** — Lightweight 3D browser planetarium and space explorer built with Three.js, TypeScript, and `astronomy-engine`.
-- **[`ia-hybrid-scraper-examples`](https://github.com/sena-mp4/ia-hybrid-scraper-examples)** — Input presets, async Python/Bash/n8n examples, and sample outputs for the Internet Archive Hybrid Scraper Apify Actor.
-- **[`b2b-domain-enricher-examples`](https://github.com/sena-mp4/b2b-domain-enricher-examples)** — API examples, sample output, and an n8n lead-qualification template for the B2B Domain Enricher Apify Actor.
+[Repository](https://github.com/sena-mp4/stude-now) · [Live app](https://stude-now.estudo-sistema.workers.dev)
 
-## Stack and tools
+`stude.now` is a local-first active recall study app that runs on Cloudflare Workers. It turns notes, PDFs, notebook photos, and short audio clips into spaced-repetition quizzes scheduled with `ts-fsrs`. It supports 10 languages and includes privacy controls (`/privacidade`, `/termos`) alongside Pix and international checkout.
 
-- **Languages:** TypeScript, Python, JavaScript, SQL, HTML, CSS.
-- **Web and edge:** Next.js, `vinext`, React, Cloudflare Workers, Vite, Tailwind CSS, Three.js, PWAs.
-- **Data and auth:** Supabase (PostgreSQL, Row Level Security, Auth), PGlite, Zod, Drizzle ORM, SQLite.
-- **Automation and scraping:** Apify Actors, n8n, async Python (`asyncio`, `httpx`, `curl_cffi`), JSON/CSV pipelines.
-- **Testing and tooling:** Vitest, Playwright, pytest, Git, GitHub Actions, Docker.
+## Stack
+
+- TypeScript, React, Next.js (`vinext`), and Cloudflare Workers
+- Supabase (PostgreSQL with Row Level Security) and `ts-fsrs`
+- Vitest and Playwright
 
 ## Contact
 
-- Email: [oi@stude.now](mailto:oi@stude.now)
-- Or open an issue on any public repository.
+Email [oi@stude.now](mailto:oi@stude.now) or open an issue on the [stude-now](https://github.com/sena-mp4/stude-now/issues) repository.
