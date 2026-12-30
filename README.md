@@ -1,4 +1,4 @@
-# Sudo
+# Sena
 
 I code as a hobby and usually have more than one idea going at a time, ranging from web apps to browser scripts.
 
