@@ -1,19 +1,26 @@
-# José Ribamar (`sena-mp4`)
+# Sudo
 
-I build web apps and study tools. Right now I am focused on [stude.now](https://stude-now.estudo-sistema.workers.dev).
+I code as a hobby and usually have more than one idea going at a time, ranging from web apps to browser scripts.
 
-## stude.now
+## Projects
 
-[Repository](https://github.com/sena-mp4/stude-now) · [Live app](https://stude-now.estudo-sistema.workers.dev)
+### stude.now
 
-`stude.now` is a local-first active recall study app that runs on Cloudflare Workers. It turns notes, PDFs, notebook photos, and short audio clips into spaced-repetition quizzes scheduled with `ts-fsrs`. It supports 10 languages and includes privacy controls (`/privacidade`, `/termos`) alongside Pix and international checkout.
+Local-first active recall study app running on Cloudflare Workers. It turns notes, PDFs, notebook photos, and short audio clips into spaced-repetition quizzes scheduled with `ts-fsrs`. It supports 10 languages and includes privacy controls (`/privacidade`, `/termos`) along with Pix and international checkout.
+
+### xCloud AimHUD
+
+TypeScript userscript (still in development) for Xbox Cloud Gaming in the browser. It draws an on-screen overlay showing each Xbox button next to the keyboard or mouse input mapped to it, and adds configurable mouse aiming with noise gate, radial anti-deadzone, response curve, and a toggle for `unadjustedMovement` in Pointer Lock.
 
 ## Stack
 
-- TypeScript, React, Next.js (`vinext`), and Cloudflare Workers
+- TypeScript, JavaScript, HTML, CSS, and SQL
+- React, Next.js (`vinext`), and Cloudflare Workers
 - Supabase (PostgreSQL with Row Level Security) and `ts-fsrs`
-- Vitest and Playwright
+- Shadow DOM, Tampermonkey userscripts, Pointer Lock API, Gamepad API, and `localStorage`
+- Node.js, npm, esbuild, Vitest, and Playwright
+- Git, GitHub, GitHub CLI, and GitHub Releases
 
 ## Contact
 
-Email [oi@stude.now](mailto:oi@stude.now) or open an issue on the [stude-now](https://github.com/sena-mp4/stude-now/issues) repository.
+Open to conversations. Just say hi.
